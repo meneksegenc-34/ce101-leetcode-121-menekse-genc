@@ -71,7 +71,7 @@ The images are captures of Xfce Terminal running Bash and GCC in the preparation
 
 ## AI assistance and student verification
 
-OpenAI ChatGPT (Codex) prepared the programs, tests, evidence, explanations and report. It checked the baseline against the official handout, built and ran each file, compared the four predictions with actual output, and cross-checked the implementations on the exhaustive small inputs. The personal verification exercise and three exact instructions from the request appear on page 6 of the report. These excerpts came from a single requester message. Menekşe’s personal tests, three prompts and reasoning have not yet been documented.
+OpenAI ChatGPT (Codex) prepared the programs, tests, evidence, explanations and report. It checked the baseline against the official handout, built and ran each file, compared the four predictions with actual output, and cross-checked the implementations on the exhaustive small inputs. Page 6 quotes three separate messages from the requester and gives the observed result of an additional run on `[6, 2, 5, 1]`. The original and both optimized functions returned 3. Menekşe’s personal tests, three prompts and reasoning have not yet been documented.
 
 To complete the student exercise, run the commands above, trace both algorithms on `[6, 2, 5, 1]`, explain the two complexities in your own words and record what you accepted or changed after asking your three questions.
 
