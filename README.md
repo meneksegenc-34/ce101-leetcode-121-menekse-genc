@@ -60,7 +60,7 @@ A separate Python checker enumerated every earlier–later pair for each of the 
 | [extra_tests.c](extra_tests.c) | Unchanged starter function with a new main for Tests 3 and 4. |
 | [optimized_time.c](optimized_time.c) | One-pass solution and four-test main. |
 | [optimized_space.c](optimized_space.c) | The same program, built separately for the memory analysis. |
-| [report.pdf](report.pdf) | Six-page technical report, trace table, screenshots, disclosure and personal verification exercise. |
+| [report.pdf](report.pdf) | Six-page technical report, trace table, screenshots, AI disclosure and a worked verification example. |
 | [screenshots/test_original.png](screenshots/test_original.png) | GCC command and actual output for the two starter tests. |
 | [screenshots/extra_tests.png](screenshots/extra_tests.png) | GCC command and output for the two new inputs. |
 | [screenshots/optimized_time.png](screenshots/optimized_time.png) | Independent compilation and four results for the time version. |
@@ -71,7 +71,7 @@ The images are captures of Xfce Terminal running Bash and GCC in the preparation
 
 ## AI assistance and student verification
 
-OpenAI ChatGPT (Codex) prepared the programs, tests, evidence, explanations and report. It checked the baseline against the official handout, built and ran each file, compared the four predictions with actual output, and cross-checked the implementations on the exhaustive small inputs. Page 6 quotes three separate messages from the requester and gives the observed result of an additional run on `[6, 2, 5, 1]`. The original and both optimized functions returned 3. Menekşe’s personal tests, three prompts and reasoning have not yet been documented.
+OpenAI ChatGPT (Codex) prepared the programs, tests, evidence, explanations and report. It checked the baseline against the official handout, built and ran each file, compared the four predictions with actual output, and cross-checked the implementations on the exhaustive small inputs. Page 6 quotes three technical instructions from the original project request and gives the observed result of an additional run on `[6, 2, 5, 1]`. The original and both optimized functions returned 3. Menekşe’s personal tests, three prompts and reasoning have not yet been documented.
 
 To complete the student exercise, run the commands above, trace both algorithms on `[6, 2, 5, 1]`, explain the two complexities in your own words and record what you accepted or changed after asking your three questions.
 
